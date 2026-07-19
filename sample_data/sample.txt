@@ -1,0 +1,5 @@
+MCA Fourth Semester Project Report
+Enhanced Secure Data Hiding System using DNA Encoding and Autokey Cipher
+This is a sample confidential file used to demonstrate file-level encryption
+and decryption within the proposed system. It contains multiple lines,
+punctuation, numbers (12345), and mixed case text to validate correctness.

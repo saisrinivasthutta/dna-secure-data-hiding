@@ -84,5 +84,4 @@ Full mathematical treatment, proofs, and complexity analysis are in the accompan
 
 ## Author
 
-(Candidate Name Placeholder) — MCA 4th Semester
-Guide: Mr. M Phani Kumar, Assistant Professor
+Sai Srinivas Thutta
